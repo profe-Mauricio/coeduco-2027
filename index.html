@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COEDUCO | Plataforma Educativa</title><link rel="stylesheet" href="css/estilos.css"></head>
+<body><aside class="sidebar" id="sidebar">
+<div class="logo"><div>🎓</div><b>COEDUCO</b><small>Plataforma Educativa</small></div>
+<nav><a class="active" href="#inicio">⌂　Inicio</a><a href="#asignaturas">▱　Asignaturas</a><a href="#evaluaciones">☑　Evaluaciones</a><a href="#banco">▣　Banco de preguntas</a><a href="#resultados">▥　Resultados</a><a href="#recursos">▤　Recursos</a><a href="#administracion">⚙　Administración</a></nav>
+<div class="school">🏫<small>Aprender nos une</small></div></aside>
+<main><header><button id="menuToggle">☰</button><span>♧　 👤 Administrador</span></header>
+<div class="content" id="inicio"><section class="intro"><div><small>PLATAFORMA EDUCATIVA INSTITUCIONAL</small><h1>Bienvenido a <em>COEDUCO</em></h1><h2>Aprender, practicar y avanzar juntos.</h2><p>Aquí encontrarás juegos, evaluaciones, talleres y recursos para todas las áreas del conocimiento.</p></div><div class="hero-art">📚 💻 ✏️</div></section>
+<section id="asignaturas"><small>DESCUBRE Y APRENDE</small><h2>▦ Explora las asignaturas</h2><div class="grid">
+<a class="card c1" href="#matematicas"><div>🧮 📐</div><h3>Matemáticas</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c2" href="#lengua"><div>📖 🔤</div><h3>Lengua Castellana</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c3" href="#ciencias"><div>🔬 🧬</div><h3>Ciencias Naturales</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c4" href="#sociales"><div>🌎 📚</div><h3>Ciencias Sociales</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c5" href="#ingles"><div>🇬🇧 💬</div><h3>Inglés</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c6" href="#fisica"><div>⚽ 🏃</div><h3>Educación Física</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c7" href="#tecnologia"><div>💻 ⚙️</div><h3>Tecnología e Informática</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c8" href="#etica"><div>🤝 ❤️</div><h3>Ética y Valores</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c9" href="#religion"><div>📘 ✨</div><h3>Educación Religiosa</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a>
+<a class="card c10" href="#artistica"><div>🎨 🖌️</div><h3>Educación Artística</h3><p>🎮 Juegos y actividades</p><p>▣ Evaluaciones y recursos</p></a></div></section>
+<section id="evaluaciones" class="tools"><small>HERRAMIENTAS DE TRABAJO</small><h2>Administración académica</h2><div class="toolgrid">
+<article><b>📝 Evaluaciones</b><p>Crea y organiza evaluaciones.</p><button onclick="crearEvaluacion()">Crear evaluación</button></article>
+<article id="banco"><b>📚 Banco de preguntas</b><p>Preguntas organizadas por área y grado.</p></article><article id="resultados"><b>📊 Resultados</b><p>Consulta avances de estudiantes.</p></article><article id="recursos"><b>📂 Recursos</b><p>Guías, talleres y materiales.</p></article></div>
+<div class="saved"><h3>Mis evaluaciones</h3><div id="vacio">Todavía no has creado evaluaciones.</div></div></section></div></main>
+<div class="modal" id="modalEvaluacion"><div class="dialog"><button class="x" onclick="cerrarFormulario()">×</button><h2>Crear evaluación</h2><form id="formEvaluacion">
+<label>Nombre de la evaluación</label><input id="nombreEvaluacion" required placeholder="Ej. Operaciones con números enteros">
+<label>Asignatura</label><select id="asignatura" required><option value="">Selecciona</option><option>Matemáticas</option><option>Lengua Castellana</option><option>Ciencias Naturales</option><option>Ciencias Sociales</option><option>Inglés</option><option>Educación Física</option><option>Tecnología e Informática</option><option>Ética y Valores</option><option>Educación Religiosa</option><option>Educación Artística</option><option>Otra</option></select>
+<label>Grado</label><select id="grado" required><option value="">Selecciona</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select>
+<label>Tiempo (minutos)</label><input id="tiempo" type="number" min="1" placeholder="45"><label>Descripción</label><textarea id="descripcion"></textarea>
+<div class="actions"><button type="button" class="light" onclick="cerrarFormulario()">Cancelar</button><button type="submit">Guardar evaluación</button></div></form></div></div>
+<script src="js/app.js"></script></body></html>
